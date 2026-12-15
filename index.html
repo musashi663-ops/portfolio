@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Webページ制作 見本集 | GreenFreshLeaves</title>
+  <style>
+    :root {
+      --green-dark: #2f5d46;
+      --green: #4f8a68;
+      --green-light: #e6f0e9;
+      --bg: #f5f8f4;
+      --text: #263229;
+      --sub: #5f6f63;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Hiragino Sans", "Yu Gothic UI", "Yu Gothic", "Meiryo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, var(--green-dark), var(--green));
+      color: #ffffff;
+      text-align: center;
+      padding: 56px 20px 64px;
+    }
+    header .icon { font-size: 48px; }
+    header h1 { margin: 8px 0 4px; font-size: 26px; letter-spacing: 0.04em; }
+    header p { margin: 0; opacity: 0.9; }
+    main {
+      max-width: 760px;
+      margin: -32px auto 0;
+      padding: 0 16px 48px;
+    }
+    .card {
+      display: block;
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 2px 12px rgba(47, 93, 70, 0.1);
+      margin-bottom: 20px;
+      transition: transform 0.15s;
+    }
+    .card:hover { transform: translateY(-2px); }
+    .thumb {
+      height: 150px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(160deg, #3a3326, #1c2230);
+      color: #e2c27f;
+      font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+    }
+    .thumb .mark {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #b7282e 0, rgba(183, 40, 46, 0.6) 55%, rgba(183, 40, 46, 0) 75%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 42px;
+      margin-right: 16px;
+    }
+    .thumb .name { font-size: 20px; letter-spacing: 0.2em; }
+    .thumb .name small {
+      display: block;
+      font-family: "Times New Roman", serif;
+      font-style: italic;
+      font-size: 13px;
+      letter-spacing: 0.15em;
+      color: #d8c39a;
+    }
+    .body { padding: 18px 22px 20px; }
+    .body h2 { margin: 0 0 4px; font-size: 18px; color: var(--green-dark); }
+    .body p { margin: 0; color: var(--sub); font-size: 14px; }
+    .tags { margin-top: 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+    .tags span {
+      background: var(--green-light);
+      color: var(--green-dark);
+      font-size: 12px;
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+    .more { margin-top: 10px; font-size: 14px; color: var(--green); font-weight: bold; }
+    footer { text-align: center; color: var(--sub); font-size: 12px; padding: 0 16px 40px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="icon">🌿</div>
+    <h1>Webページ制作 見本集</h1>
+    <p>GreenFreshLeaves</p>
+  </header>
+
+  <main>
+    <a class="card" href="bakery/">
+      <div class="thumb">
+        <div class="mark">茜</div>
+        <div class="name">パン工房 茜<small>Boulangerie</small></div>
+      </div>
+      <div class="body">
+        <h2>パン屋さんのホームページ</h2>
+        <p>紺と金で高級感のあるデザイン。おすすめ商品、お知らせ、予約、営業時間・アクセスを1ページにまとめました。</p>
+        <div class="tags"><span>スマホ対応</span><span>予約ボタン</span><span>高級感</span></div>
+        <div class="more">見本を見る →</div>
+      </div>
+    </a>
+
+    <a class="card" href="patisserie/">
+      <div class="thumb">
+        <div class="mark">茜</div>
+        <div class="name">パティスリー 茜<small>Pâtisserie</small></div>
+      </div>
+      <div class="body">
+        <h2>ケーキ屋さんのホームページ</h2>
+        <p>パン屋の見本をもとに、商品・文章・イラストをケーキ屋向けに作り変えた見本です。</p>
+        <div class="tags"><span>スマホ対応</span><span>予約ボタン</span><span>線のイラスト</span></div>
+        <div class="more">見本を見る →</div>
+      </div>
+    </a>
+  </main>
+
+  <footer>※掲載している店名・住所・電話番号はすべて架空のものです</footer>
+</body>
+</html>
